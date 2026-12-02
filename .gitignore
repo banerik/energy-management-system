@@ -1,0 +1,16 @@
+.idea/
+*.iml
+.DS_Store
+*/target/
+*/.idea/
+node_modules/
+*/node_modules/
+dist/
+*/dist/
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.key
+db_dumps/
